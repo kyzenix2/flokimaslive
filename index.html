@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <script>document.documentElement.classList.remove("no-js");</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floki's Christmas ($FLOKIMAS) | The Viking Santa on Ethereum</title>
+  <meta name="description" content="Floki's Christmas ($FLOKIMAS) - Elon's Shiba Inu Floki suited up as the Viking Santa. Launching on Ethereum." />
+  <meta name="theme-color" content="#060814" />
+  <meta property="og:title" content="Floki's Christmas ($FLOKIMAS)" />
+  <meta property="og:description" content="The Viking Santa has landed on Ethereum. CA: 0x64f44194251a92e8649899e0567ad95bf9e3edf4." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/hero.webp" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Floki's Christmas home">
+        <img src="assets/flokimas-logo.webp" alt="Floki's Christmas logo" width="44" height="44" />
+        <span class="brand-text">FLOKI'S <b>CHRISTMAS</b></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#lore">Lore</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#buy">How to Buy</a>
+        <a href="#token">Token</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn social" data-social="x" href="https://x.com/flokimasX" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="icon-btn social" data-social="tg" href="#" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.33-4.78 8.7-7.86c.38-.33-.08-.52-.59-.19L6.98 12.99l-4.63-1.45c-1-.31-1.02-1 .21-1.48l18.1-6.98c.84-.3 1.57.2 1.28 1.22z"/></svg>
+        </a>
+        <a class="btn btn-primary btn-sm" data-trade href="https://app.uniswap.org/swap?chain=mainnet" target="_blank" rel="noopener noreferrer">
+          <span>Buy $FLOKIMAS</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#lore">Lore</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#buy">How to Buy</a>
+      <a href="#token">Token</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="badges">
+            <span class="badge badge-eth">
+              <svg viewBox="0 0 256 417" aria-hidden="true"><path fill="#8fa4ff" d="m127.9 0-2.8 9.5v275.7l2.8 2.8 127.9-75.6z"/><path fill="#627eea" d="M127.9 0 0 212.3l127.9 75.6V154.2z"/><path fill="#8fa4ff" d="m127.9 312.2-1.6 1.9v98.7l1.6 4.6L256 236.6z"/><path fill="#627eea" d="M127.9 417.4v-105.2L0 236.6z"/><path fill="#c3ceff" d="m127.9 287.9 127.9-75.6-127.9-58.1z"/><path fill="#8197ee" d="m0 212.3 127.9 75.6V154.2z"/></svg>
+              Ethereum ERC-20
+            </span>
+            <span class="badge badge-xmas">Viking Santa Season</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="line">FLOKI'S</span>
+            <span class="line grad">CHRISTMAS</span>
+            <span class="ticker">$FLOKIMAS</span>
+          </h1>
+          <p class="hero-sub">Elon's Shiba Inu <strong>Floki</strong> suits up as the <strong>Viking Santa</strong>. The Christmas meme that started with one legendary post is back, this time on Ethereum.</p>
+
+          <div class="ca-bar" role="group" aria-label="Contract address">
+            <span class="ca-label">CA</span>
+            <code class="ca-value" data-ca>0x64f44194251a92e8649899e0567ad95bf9e3edf4</code>
+            <button class="ca-copy" data-copy type="button" aria-label="Copy contract address">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 5.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span data-copy-label>Copy</span>
+            </button>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" data-trade href="https://app.uniswap.org/swap?chain=mainnet" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2 4.5 13.5H11L9.8 22 19.5 9.8H13z"/></svg>
+              <span>Trade on Uniswap</span>
+            </a>
+            <a class="btn btn-ghost" href="#lore">Discover the Lore</a>
+            <a class="btn btn-ghost social" data-social="x" href="https://x.com/flokimasX" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              Follow on X
+            </a>
+            <a class="btn btn-ghost social" data-social="tg" href="#" target="_blank" rel="noopener noreferrer" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.33-4.78 8.7-7.86c.38-.33-.08-.52-.59-.19L6.98 12.99l-4.63-1.45c-1-.31-1.02-1 .21-1.48l18.1-6.98c.84-.3 1.57.2 1.28 1.22z"/></svg>
+              Telegram
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-frame">
+            <img src="assets/hero.webp" alt="Floki the Shiba Inu as the Viking Santa carrying a sack of glowing gifts in front of a crystal Ethereum diamond" width="1000" height="1000" />
+          </div>
+          <div class="sticker sticker-a"><span>$FLOKIMAS</span></div>
+          <div class="sticker sticker-b">
+            <svg viewBox="0 0 256 417" aria-hidden="true"><path fill="#fff" d="m127.9 0-2.8 9.5v275.7l2.8 2.8 127.9-75.6z" opacity=".7"/><path fill="#fff" d="M127.9 0 0 212.3l127.9 75.6V154.2z"/><path fill="#fff" d="m127.9 312.2-1.6 1.9v98.7l1.6 4.6L256 236.6z" opacity=".7"/><path fill="#fff" d="M127.9 417.4v-105.2L0 236.6z"/></svg>
+            ON ETHEREUM
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>$FLOKIMAS</span><i></i><span>FLOKI'S CHRISTMAS</span><i></i><span>VIKING SANTA</span><i></i><span>ETHEREUM</span><i></i><span>HO HO HODL</span><i></i>
+            <span>$FLOKIMAS</span><i></i><span>FLOKI'S CHRISTMAS</span><i></i><span>VIKING SANTA</span><i></i><span>ETHEREUM</span><i></i><span>HO HO HODL</span><i></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LORE ============ -->
+    <section class="section" id="lore">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">The Flokimas Lore</span>
+          <h2 class="section-title">From one Christmas post <span class="grad">to a Viking Santa legend</span></h2>
+          <p class="section-sub">The story behind $FLOKIMAS is real, and it starts with Elon Musk's own Shiba Inu.</p>
+        </div>
+
+        <div class="lore-grid">
+          <figure class="lore-media reveal">
+            <img src="assets/lore.webp" alt="Floki in a red Santa suit and Viking helmet standing in front of a fireplace with a candy cane heart, recreating the famous Floki Santa photo" width="1280" height="720" loading="lazy" />
+            <figcaption>
+              <span class="cap-tag">Dec 25, 2021</span>
+              Elon's "Floki Santa" Christmas photo, reimagined with the Viking helmet.
+            </figcaption>
+          </figure>
+
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <span class="tl-date">June 25, 2021</span>
+              <h3>Floki gets his name</h3>
+              <p>Elon Musk tweets "My Shiba Inu will be named Floki." The Floki token is born the same day, and the puppy becomes one of crypto's most famous dogs.</p>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">December 25, 2021</span>
+              <h3>Floki's First Christmas</h3>
+              <p>On Christmas Day, Elon posts a photo captioned "Floki Santa": Floki standing in a red Santa suit with white fur trim in front of a fireplace, under a candy cane heart. The official Floki timeline marks it as "Floki's First Christmas."</p>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">December 2021</span>
+              <h3>The Santa Floki wave</h3>
+              <p>The post sets off a wave of Santa Floki meme tokens. Days later, crypto media reported a Santa Floki token surging thousands of percent after the tweet.</p>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">December 25, 2022</span>
+              <h3>A yearly tradition</h3>
+              <p>Elon shares Floki in a Christmas costume again, recorded on the Floki timeline as "Floki 'n Friends, Christmas 2022." Christmas Floki became a tradition.</p>
+            </li>
+            <li class="tl-item reveal tl-now">
+              <span class="tl-date">Now, on Ethereum</span>
+              <h3>Floki's Christmas: $FLOKIMAS</h3>
+              <p>Floki puts on the Viking helmet, gold horns and all, over the Santa suit. The Viking Santa is ready to deliver Christmas on Ethereum.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Festive Visuals</span>
+          <h2 class="section-title">The Viking Santa <span class="grad">meme gallery</span></h2>
+        </div>
+        <div class="gallery">
+          <figure class="g-card g-wide reveal">
+            <img src="assets/vibe.webp" alt="Floki in Viking Santa gear riding a chrome rocket sleigh over a neon city with a trail of green candles" width="1280" height="720" loading="lazy" />
+            <figcaption><b>Santa Rally Sleigh</b><span>Rocket sleigh, green candles, full send.</span></figcaption>
+          </figure>
+          <figure class="g-card reveal">
+            <img src="assets/hero.webp" alt="Floki the Viking Santa with a sack of gifts and a crystal Ethereum diamond" width="1000" height="1000" loading="lazy" />
+            <figcaption><b>Gift Delivery</b><span>The sack is loaded for Ethereum.</span></figcaption>
+          </figure>
+          <figure class="g-card reveal">
+            <img src="assets/lore.webp" alt="Floki by the Christmas fireplace in Santa suit and Viking helmet" width="1280" height="720" loading="lazy" />
+            <figcaption><b>By the Fireplace</b><span>Where the Floki Santa meme began.</span></figcaption>
+          </figure>
+          <figure class="g-card g-logo reveal">
+            <img src="assets/flokimas-logo.webp" alt="Floki's Christmas logo: Floki in Viking Santa helmet inside a gold ring" width="500" height="500" loading="lazy" />
+            <figcaption><b>The Official Mark</b><span>$FLOKIMAS</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO BUY ============ -->
+    <section class="section" id="buy">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How to Buy</span>
+          <h2 class="section-title">Get $FLOKIMAS <span class="grad">in 4 steps</span></h2>
+          <p class="section-sub">$FLOKIMAS launches on Ethereum. Always double-check the contract address from official channels.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M16 14.5h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>Get an Ethereum wallet</h3>
+            <p>Install a self-custody wallet that supports Ethereum, such as MetaMask or Rabby, and keep your recovery phrase safe.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <div class="step-icon"><svg viewBox="0 0 256 417" aria-hidden="true"><path fill="currentColor" d="m127.9 0-2.8 9.5v275.7l2.8 2.8 127.9-75.6z" opacity=".7"/><path fill="currentColor" d="M127.9 0 0 212.3l127.9 75.6V154.2z"/><path fill="currentColor" d="m127.9 312.2-1.6 1.9v98.7l1.6 4.6L256 236.6z" opacity=".7"/><path fill="currentColor" d="M127.9 417.4v-105.2L0 236.6z"/></svg></div>
+            <h3>Fund it with ETH</h3>
+            <p>Buy ETH on an exchange and withdraw it to your wallet on the Ethereum Mainnet. Keep a little extra ETH for gas.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3m3 3-3 3M17 17H6l3 3m-3-3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Open Uniswap</h3>
+            <p>Go to the Uniswap app, connect your wallet and make sure the network is set to Ethereum.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">04</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Swap ETH for $FLOKIMAS</h3>
+            <p>Paste the official $FLOKIMAS contract address, choose the amount of ETH, confirm the swap and enjoy the ride.</p>
+          </article>
+        </div>
+        <div class="steps-cta reveal">
+          <a class="btn btn-primary" data-trade href="https://app.uniswap.org/swap?chain=mainnet" target="_blank" rel="noopener noreferrer">
+            <span>Open Uniswap</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <span class="tba-note" data-tba-note>Trading opens once the contract address is live.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOKEN INFO ============ -->
+    <section class="section section-alt" id="token">
+      <div class="container token-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contract and Token Info</span>
+          <h2 class="section-title">Verify before <span class="grad">you ape</span></h2>
+          <p class="section-sub">Only trust the contract address posted on this website and the official $FLOKIMAS channels. Same-name tokens on other chains are not affiliated.</p>
+          <div class="token-logo-wrap">
+            <img src="assets/flokimas-logo.webp" alt="Floki's Christmas logo" width="500" height="500" loading="lazy" />
+          </div>
+        </div>
+        <div class="token-card reveal">
+          <div class="token-card-head">
+            <img src="assets/flokimas-logo.webp" alt="" width="56" height="56" loading="lazy" />
+            <div>
+              <strong>Floki's Christmas</strong>
+              <span>$FLOKIMAS</span>
+            </div>
+            <span class="status-pill" data-status>Launching soon</span>
+          </div>
+          <dl class="token-rows">
+            <div><dt>Token Name</dt><dd>Floki's Christmas</dd></div>
+            <div><dt>Ticker</dt><dd>$FLOKIMAS</dd></div>
+            <div><dt>Chain</dt><dd>Ethereum</dd></div>
+            <div><dt>Standard</dt><dd>ERC-20</dd></div>
+            <div class="row-ca"><dt>Contract</dt><dd><code data-ca>0x64f44194251a92e8649899e0567ad95bf9e3edf4</code>
+              <button class="mini-copy" data-copy type="button" aria-label="Copy contract address">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 5.5V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </button></dd></div>
+          </dl>
+          <div class="token-links">
+            <a class="btn btn-primary btn-sm" data-trade href="https://app.uniswap.org/swap?chain=mainnet" target="_blank" rel="noopener noreferrer">Uniswap</a>
+            <a class="btn btn-ghost btn-sm" data-etherscan href="https://etherscan.io/" target="_blank" rel="noopener noreferrer">Etherscan</a>
+            <a class="btn btn-ghost btn-sm" data-dexscreener href="https://dexscreener.com/ethereum" target="_blank" rel="noopener noreferrer">DexScreener</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/flokimas-logo.webp" alt="Floki's Christmas logo" width="52" height="52" loading="lazy" />
+        <div>
+          <strong>Floki's Christmas</strong>
+          <span>$FLOKIMAS on Ethereum</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#lore">Lore</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#buy">How to Buy</a>
+        <a href="#token">Token</a>
+        <a class="social" data-social="x" href="https://x.com/flokimasX" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="social" data-social="tg" href="#" target="_blank" rel="noopener noreferrer" hidden>Telegram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>$FLOKIMAS is a meme coin with no intrinsic value or expectation of financial return. It is not affiliated with Elon Musk, the Floki project or any other Floki or Santa Floki token. Crypto is volatile. Do your own research.</p>
+      <p class="copy">&copy; <span id="year">2026</span> Floki's Christmas ($FLOKIMAS)</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
