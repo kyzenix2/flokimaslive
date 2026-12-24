@@ -6,7 +6,11 @@
   const hasCa = /^0x[a-fA-F0-9]{40}$/.test(ca);
 
   // ---- Contract address ----
-  document.querySelectorAll("[data-ca]").forEach(el => { el.textContent = hasCa ? ca : "TBA (Launching on Ethereum)"; });
+  document.querySelectorAll("[data-ca]").forEach(el => {
+    const parts = el.querySelectorAll("span");
+    if (hasCa && parts.length === 2 && ca.length === 42) { parts[0].textContent = ca.slice(0, 22); parts[1].textContent = ca.slice(22); return; }
+    el.textContent = hasCa ? ca : "TBA (Launching on Ethereum)";
+  });
   document.querySelectorAll("[data-tba-note]").forEach(el => { el.hidden = hasCa; });
   document.querySelectorAll("[data-status]").forEach(el => {
     el.textContent = hasCa ? "Live on Ethereum" : "Launching soon";
