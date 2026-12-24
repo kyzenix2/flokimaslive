@@ -12,7 +12,7 @@ window.FLOKIMAS_CONFIG = {
   CHAIN: "Ethereum",
   CHAIN_ID: 1,
 
-  CA: "0xb70cb9bc8fce2e9b8bf48c386912a1d073ce3661",
+  CA: "0x915ba2df37b30fa5d316321866b19003dc466283",
   X_URL: "https://x.com/flokimas_on_eth",
   TG_URL: "",
 
