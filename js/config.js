@@ -1,5 +1,5 @@
 /* =========================================================
-   Floki's Christmas ($FLOKIMAS) - Ethereum site config
+   Santa Floki ($FLOKIMAS) - Ethereum site config
    To go live, edit ONLY this file:
      - CA:     set to the Ethereum ERC-20 address, e.g. "0x..."  (keep "TBA" until launch)
      - X_URL:  official X account URL   (leave "" to keep hidden)
@@ -7,7 +7,7 @@
    Trade / explorer links switch to the token automatically once CA is a valid 0x address.
    ========================================================= */
 window.FLOKIMAS_CONFIG = {
-  NAME: "Floki's Christmas",
+  NAME: "Santa Floki",
   TICKER: "FLOKIMAS",
   CHAIN: "Ethereum",
   CHAIN_ID: 1,
